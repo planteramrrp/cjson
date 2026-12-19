@@ -1,7 +1,7 @@
 # cjson
 ## Usage
 `json_field(text, &key, &value, 1)`<br>
-`text` is pointer to beginning of first key
+`text` is pointer to beginning of first key<br>
 returns pointer to beginning of next key
 ## Example
 ```
